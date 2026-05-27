@@ -2,6 +2,17 @@
 
 Open Trajectory Gym is a pipeline for post-training security LLMs on CTF challenge trajectories. It combines TRL for supervised fine-tuning, SkyRL for online reinforcement learning with live tool execution, and GEPA for prompt evolution -- producing locally deployable security agents from open-weight models.
 
+## Contributor License Agreement
+
+Before we can merge your first pull request, you need to sign the
+[Contributor License Agreement](./CLA.md). The CLA bot will comment on your PR
+with instructions — you sign by posting a single comment, once, and the bot
+remembers you for every future PR.
+
+If you are contributing on behalf of an employer, please confirm with them
+that you have authorization to sign before doing so. For corporate-wide
+agreements, contact the maintainers.
+
 ## Development Setup
 
 ```bash
@@ -73,4 +84,6 @@ No changes to the reward function, tool definitions, or training loop are needed
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [MIT License](./LICENSE).
+The Project is distributed under the [MIT License](./LICENSE). Contributors
+grant rights to the Project through the [Contributor License Agreement](./CLA.md),
+which authorizes the Project to distribute Contributions under MIT.

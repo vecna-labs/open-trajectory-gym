@@ -1,7 +1,7 @@
 # Open Trajectory Gym Individual Contributor License Agreement
 
 Thank you for your interest in contributing to Open Trajectory Gym (the
-"Project"), maintained by the Open Trajectory Gym Contributors ("We" or "Us").
+"Project"), maintained by Vecna AI, Inc. ("We" or "Us").
 
 This Contributor License Agreement ("Agreement") documents the rights granted
 by contributors to Us. To make this document effective, please sign it
